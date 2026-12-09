@@ -9,6 +9,7 @@ from app.config import settings
 from app.db import connection, audit
 from app.observability import trace, initialize
 
+#initialize
 initialize()
 
 logging.basicConfig(level=logging.INFO,format='%(asctime)s %(levelname)s %(message)s')
