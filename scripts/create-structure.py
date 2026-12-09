@@ -1,7 +1,7 @@
 
 from pathlib import Path
 
-# Project folders
+# Project folders structure
 folders = [
     "app",
     "app/templates",
