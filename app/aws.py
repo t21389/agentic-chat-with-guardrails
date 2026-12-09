@@ -4,7 +4,7 @@ import boto3
 from app.config import settings
 from app.observability import trace
 
-# caching 
+# caching lru
 @lru_cache
 def client(service):
     s = settings() 
